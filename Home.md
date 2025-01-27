@@ -20,8 +20,14 @@ Also see Google Drive directories with raw minutes for:
 - [GPU Web meetings](https://drive.google.com/drive/folders/0B6yb23j9HAmDSDNTcWM0a0lxRU0?resourcekey=0-XPJFvypVCQaKRvC0kgMhDg)
 - [WGSL meetings](https://drive.google.com/drive/folders/1VWJ8tQx6lSLu3hNlNpJrZguk6vLVnoVq)
 
+### 2025
+
+- [[GPU Web 2025-01-22|GPU-Web-2024-01-22]]
+
 ### 2024
 
+- [[GPU Web 2024-12-04|GPU-Web-2024-12-04]]
+- [[GPU Web 2024-11-20|GPU-Web-2024-11-20]]
 - [[GPU Web 2024-10-29/30 F2F|GPU-Web-2024-10-F2F]]
 - [[GPU Web 2024-09-18|GPU-Web-2024-09-18]]
 - [[GPU Web 2024-09-11|GPU-Web-2024-09-11]]
