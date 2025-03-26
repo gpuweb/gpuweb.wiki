@@ -24,34 +24,13 @@ Increased reach, other platforms, and bug fixes are ongoing.<sup>1</sup>
 
 ## Firefox and Servo
 
-These browser implementations are based on [wgpu](https://github.com/gfx-rs/wgpu) project in Rust.
-
-Platform-independent features:
-- [x] WGSL shaders
-  - [x] validation
-  - [ ] overridable constants
-  - [ ] behavioral analysis
-  - [ ] uniformity analysis (present currently, but not up to spec)
-- [x] buffer mapping
-- [x] core features:
-  - [x] render bundles
-  - [x] compute
-- [ ] errors
-  - [x] error model
-  - [x] error scopes
-  - [ ] graceful device lost handling
-- [x] presentation
-
-| Platform-dependent features | Vulkan | D3D12 | Metal |
-| --------------------------- | ------ | ----- | ----- |
-| present surface sharing     |        |       |       |
-| bounds checks               |:heavy_check_mark: | :heavy_check_mark: (not needed) | :heavy_check_mark: (missing vertex pulling) | 
+These browser implementations are based on the [WGPU](https://github.com/gfx-rs/wgpu) project.
 
 ### Firefox
 
-WebGPU is [enabled by default](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Experimental_features#webgpu_api) in [Nightly](https://nightly.mozilla.org/) Firefox builds. 
+WebGPU is [enabled by default](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Experimental_features#webgpu_api) in [Nightly](https://nightly.mozilla.org/) Firefox builds.
 
-All the issues and feature requests are tracked by the [Graphics: WebGPU](https://bugzilla.mozilla.org/buglist.cgi?product=Core&component=Graphics%3A%20WebGPU) component in Bugzilla. For more details, see the [Mozilla wiki](https://wiki.mozilla.org/Platform/GFX/WebGPU).
+All the issues and feature requests are tracked by the [Graphics: WebGPU](https://bugzilla.mozilla.org/buglist.cgi?product=Core&component=Graphics%3A%20WebGPU) component in Bugzilla. For initial release, please see the [`webgpu-mvp`](https://bugzilla.mozilla.org/show_bug.cgi?id=webgpu-mvp) bug. Firefox tentatively plans to ship with Firefox 141.
 
 ### Servo
 
