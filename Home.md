@@ -22,6 +22,7 @@ Also see Google Drive directories with raw minutes for:
 
 ### 2025
 
+- [[GPU Web 2025-05-28|GPU-Web-2025-05-28]]
 - [[GPU Web 2025-05-14|GPU-Web-2025-05-14]]
 - [[GPU Web 2025-04-30|GPU-Web-2025-04-30]]
 - [[GPU Web 2025-04-23|GPU-Web-2025-04-23]]
