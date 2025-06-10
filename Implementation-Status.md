@@ -50,7 +50,7 @@ In macOS Tahoe 26, iOS 26, iPadOS 26, and visionOS 26 betas it is enabled.
 
 * [wgpu-rs samples](https://wgpu.rs) for Firefox and Chrome (uses GLSL via SPIR-V), compiled from [Rust](https://github.com/gfx-rs/wgpu-rs)
 
-* [WebKit/Safari Demos](https://webkit.org/demos/webgpu) (uses WSL)
+* [WebKit/Safari Demos](https://webkit.org/demos/webgpu) See above samples
 
 * [hello-webgpu-compute.glitch.me](https://hello-webgpu-compute.glitch.me): simple demo with both the SPIR-V and WSL paths
 
