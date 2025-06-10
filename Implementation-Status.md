@@ -40,7 +40,7 @@ Work [in progress](https://github.com/servo/servo/projects/24), enabled by "dom.
 
 WebGPU is enabled by default in [Safari Technology Preview](https://developer.apple.com/safari/technology-preview/).
 
-In macOS Tahoe 26, iOS 26, and visionOS 26 betas it is enabled.
+In macOS Tahoe 26, iOS 26, iPadOS 26, and visionOS 26 betas it is enabled.
 
 # Materials
 
