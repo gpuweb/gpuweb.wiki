@@ -28,9 +28,15 @@ These browser implementations are based on the [WGPU](https://github.com/gfx-rs/
 
 ### Firefox
 
-WebGPU is [enabled by default](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Experimental_features#webgpu_api) in [Nightly](https://nightly.mozilla.org/) Firefox builds.
+WebGPU was enabled on Windows in Firefox 141, which was released on 2025-7-22. The Mozilla graphics team published a [blog post][fx141] about it.
 
-All the issues and feature requests are tracked by the [Graphics: WebGPU](https://bugzilla.mozilla.org/buglist.cgi?product=Core&component=Graphics%3A%20WebGPU) component in Bugzilla. For initial release, please see the [`webgpu-mvp`](https://bugzilla.mozilla.org/show_bug.cgi?id=webgpu-mvp) bug. Firefox tentatively plans to ship with Firefox 141.
+[fx141]: https://mozillagfx.wordpress.com/2025/07/15/shipping-webgpu-on-windows-in-firefox-141/
+
+Mozilla expects to ship on Mac and Linux in the coming months, with Android coming later.
+
+WebGPU is [enabled by default](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Experimental_features#webgpu_api) in [Nightly](https://nightly.mozilla.org/) Firefox builds on Windows, Linux, and Mac, but not on Android.
+
+All the issues and feature requests are tracked by the [Graphics: WebGPU](https://bugzilla.mozilla.org/buglist.cgi?product=Core&component=Graphics%3A%20WebGPU) component in Bugzilla.
 
 ### Servo
 
