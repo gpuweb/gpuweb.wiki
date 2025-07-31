@@ -14,13 +14,14 @@ As always, developers should develop against
 [Edge Canary](https://www.microsoftedgeinsider.com/en-us/download).
 Increased reach, other platforms, and bug fixes are ongoing.<sup>1</sup>
 
-| Android  | Chrome OS | Linux | Mac | Windows |
-| :------: | :-------: | :---: | :-: | :-----: |
-| 121 | 113 | 👷 Behind a flag<sup>2</sup> | 113 | 113 |
+| Android  | Chrome OS | Linux | Mac | Windows x86/x64 | Windows ARM64 |
+| :------: | :-------: | :---: | :-: | :-----: | :-: |
+| 121 | 113 | 👷 Behind a flag <sup>2 3</sup> | 113 | 113 | 👷 Behind a flag <sup>2</sup> |
 
-<sup>1</sup> For details, look at the [WebGPU-related components](https://issues.chromium.org/savedsearches/6760928) in the Chromium/Dawn/Tint issue tracker:
+- <sup>1</sup> For details, look at the [WebGPU-related components](https://issues.chromium.org/savedsearches/6760928) in the Chromium/Dawn/Tint issue tracker:
     Search these before [filing new bugs](https://issues.chromium.org/issues/new?noWizard=true&component=1456980).
-<br><sup>2</sup> The `chrome://flags/#enable-unsafe-webgpu` flag must be enabled (not `enable-webgpu-developer-features`). Linux experimental support also requires launching the browser with `--enable-features=Vulkan`. (If this doesn't work, first make sure your graphics drivers are up-to-date! You can also try `--enable-features=Vulkan,VulkanFromANGLE,DefaultANGLEVulkan` and please comment on [#5022](https://github.com/gpuweb/gpuweb/issues/5022) if that helps!)
+- <sup>2</sup> The `chrome://flags/#enable-unsafe-webgpu` flag must be enabled (not `enable-webgpu-developer-features`).
+- <sup>3</sup> Linux experimental support also requires launching the browser with `--enable-features=Vulkan`. (If this doesn't work, first make sure your graphics drivers are up-to-date! You can also try `--enable-features=Vulkan,VulkanFromANGLE,DefaultANGLEVulkan` and please comment on [#5022](https://github.com/gpuweb/gpuweb/issues/5022) if that helps!)
 
 ## Firefox and Servo
 
