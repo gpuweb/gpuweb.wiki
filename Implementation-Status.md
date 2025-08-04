@@ -59,8 +59,6 @@ In macOS Tahoe 26, iOS 26, iPadOS 26, and visionOS 26 betas it is enabled.
 
 * [WebKit/Safari Demos](https://webkit.org/demos/webgpu) See above samples
 
-* [hello-webgpu-compute.glitch.me](https://hello-webgpu-compute.glitch.me): simple demo with both the SPIR-V and WSL paths
-
 ## Demos
 
 * [webgpu-clustered-shading](https://github.com/toji/webgpu-clustered-shading)
