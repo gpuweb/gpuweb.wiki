@@ -48,7 +48,8 @@ Work [in progress](https://github.com/servo/servo/projects/24), enabled by "dom.
 
 ## Safari (In Progress)
 
-WebGPU is enabled by default in [Safari Technology Preview](https://developer.apple.com/safari/technology-preview/).
+* MacOS: WebGPU is enabled by default in [Safari Technology Preview](https://developer.apple.com/safari/technology-preview/).
+* iOS 18: WebGPU can be enabled by going to Settings->Safari->Advance->Experimental Features->WebGPU and WebGPU HDR
 
 In macOS Tahoe 26, iOS 26, iPadOS 26, and visionOS 26 betas it is enabled.
 
@@ -57,9 +58,7 @@ In macOS Tahoe 26, iOS 26, iPadOS 26, and visionOS 26 betas it is enabled.
 ## Samples
 
 * [webgpu-samples](https://austineng.github.io/webgpu-samples/) for Chrome and Firefox (uses WGSL, or GLSL via SPIR-V)
-
 * [wgpu-rs samples](https://wgpu.rs) for Firefox and Chrome (uses GLSL via SPIR-V), compiled from [Rust](https://github.com/gfx-rs/wgpu-rs)
-
 * [WebKit/Safari Demos](https://webkit.org/demos/webgpu) See above samples
 
 ## Demos
@@ -68,10 +67,12 @@ In macOS Tahoe 26, iOS 26, iPadOS 26, and visionOS 26 betas it is enabled.
 * [Meta-balls](https://toji.github.io/webgpu-metaballs/)
 * [Spookyball](https://spookyball.com/) - 3D version of "Breakout", Halloween theme.
 * [WebGPU Playground](https://webgpu-playground.netlify.app/) - a student project at Imperial College London. [feedback](https://forms.office.com/pages/responsepage.aspx?id=B3WJK4zudUWDC0-CZ8PTB-fvlzml-hFEprxqLaQ4CghUNUlDRzlRUFYwTVdBWlVVN1AzQzk2NjhNMS4u)
+* [three.js WebGPURenderer](https://threejs.org/examples/?q=webgpu)
 
 ## Articles
 
 * [Get started with GPU Compute on the Web](https://developers.google.com/web/updates/2019/08/get-started-with-gpu-compute-on-the-web)
+* [WebGPUFundamentals](https://webgpufundamentals.org)
 
 ## Frameworks
 
