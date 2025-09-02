@@ -22,7 +22,7 @@ Increased reach, other platforms, and bug fixes are ongoing.<sup>1</sup>
     Search these before [filing new bugs](https://issues.chromium.org/issues/new?noWizard=true&component=1456980).
 - <sup>2</sup> The `chrome://flags/#enable-unsafe-webgpu` flag must be enabled (not `enable-webgpu-developer-features`).
 - <sup>3</sup> Linux experimental support also requires launching the browser with
-  `--ozone-platform-hint=x11 --enable-features=Vulkan,VulkanFromANGLE,DefaultANGLEVulkan`
+  `--ozone-platform=x11 --enable-features=Vulkan,VulkanFromANGLE,DefaultANGLEVulkan`
   (If this doesn't work, first make sure your graphics drivers are up-to-date!
   Comment on [#5022](https://github.com/gpuweb/gpuweb/issues/5022) if things still don't work so we can check if your system needs more flags.)
 
