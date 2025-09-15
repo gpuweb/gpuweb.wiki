@@ -48,10 +48,7 @@ Work [in progress](https://github.com/servo/servo/projects/24), enabled by "dom.
 
 ## Safari (In Progress)
 
-* MacOS: WebGPU is enabled by default in [Safari Technology Preview](https://developer.apple.com/safari/technology-preview/).
-* iOS 18: WebGPU can be enabled by going to Settings->Safari->Advance->Experimental Features->WebGPU and WebGPU HDR
-
-In macOS Tahoe 26, iOS 26, iPadOS 26, and visionOS 26 betas it is enabled.
+In macOS Tahoe 26, iOS 26, iPadOS 26, and visionOS 26, WebGPU is supported and enabled by default.
 
 # Materials
 
