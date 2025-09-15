@@ -46,7 +46,7 @@ All the issues and feature requests are tracked by the [Graphics: WebGPU](https:
 
 Work [in progress](https://github.com/servo/servo/projects/24), enabled by "dom.webgpu.enabled" pref.
 
-## Safari (In Progress)
+## Safari
 
 In macOS Tahoe 26, iOS 26, iPadOS 26, and visionOS 26, WebGPU is supported and enabled by default.
 
