@@ -52,6 +52,8 @@ In macOS Tahoe 26, iOS 26, iPadOS 26, and visionOS 26, WebGPU is supported and e
 
 Please file any bugs, suggestions, or missing optional feature requests to https://bugs.webkit.org/enter_bug.cgi?product=WebKit&component=WebGPU
 
+Safari Technology Preview, https://developer.apple.com/safari/technology-preview/, on macOS 26 can be used to verify the latest features and bug fixes to Safari's WebGPU implementation.
+
 # Materials
 
 ## Samples
