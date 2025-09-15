@@ -50,6 +50,8 @@ Work [in progress](https://github.com/servo/servo/projects/24), enabled by "dom.
 
 In macOS Tahoe 26, iOS 26, iPadOS 26, and visionOS 26, WebGPU is supported and enabled by default.
 
+Please file any bugs, suggestions, or missing optional feature requests to https://bugs.webkit.org/enter_bug.cgi?product=WebKit&component=WebGPU
+
 # Materials
 
 ## Samples
