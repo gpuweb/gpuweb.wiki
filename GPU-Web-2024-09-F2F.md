@@ -1,7 +1,9 @@
 # GPU Web WG Toronto F2F meeting 2025-09-16/17
 
-Chair:   
-Scribe:   
+[Find the original doc for the minutes with the images and links here](https://docs.google.com/document/d/1WnEj8jwUxgEeoMhUf5AuSoGoaHsZAAGmEk_P8ktlzbY)
+
+Chair: CW + JB
+Scribe: Many folks, thank you!
 **Location:** [Google Toronto, 65 King Street, Toronto, ON M5C 1G3, Canada](https://maps.app.goo.gl/Ha1XmNLWXi3LNEjq9)  
 **Room: "**Depanneur" on the 2nd floor, note that a Google employee will have to accompany you to take the elevator to that floor.  
 **Date / Time:** September 16th and 17th from 9AM to 5PM Toronto-time (EDT).  
