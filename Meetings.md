@@ -8,13 +8,13 @@ Our meetings have calendar invites with attached Google Meet invites. To be adde
 
 Time: Every Tuesday 11am-noon.
 
-Contact: Kelsey Gilbert <kelsey.gilbert@mozilla.com>
+Contact: Jim Blandy <jblandy@mozilla.com>
 
 ## WGSL "Office Hours" (optional)
 
 Time: Every Wednesday 10am-11am.
 
-Contact: Kelsey Gilbert <kelsey.gilbert@mozilla.com>
+Contact: Jim Blandy <jblandy@mozilla.com>
 
 "Office Hours" are offered as open, supplemental, and very optional collaboration sessions to work on details and brainstorming. No decisions are made during office hours except ones that would be otherwise resolved on GitHub issues/PRs. Our "official" discussion and decision session/forum is still the WGSL meeting itself.
 
