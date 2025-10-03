@@ -10,9 +10,6 @@
 - [Meetings](https://github.com/gpuweb/gpuweb/wiki/Meetings)
 - [Workflow](https://github.com/gpuweb/gpuweb/wiki/Workflow)
 
-<details><summary>MINUTES</summary>
-<p>
-
 ## Minutes
 
 Also see Google Drive directories with raw minutes for:
@@ -51,9 +48,6 @@ Also see Google Drive directories with raw minutes for:
 - [[Minutes for 2019]]
 - [[Minutes for 2018]]
 - [[Minutes for 2017]]
-
-</p>
-</details>
 
 ## Miscellaneous
 
