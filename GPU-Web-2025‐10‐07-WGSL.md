@@ -1,12 +1,12 @@
 # ⏳ Timeboxes (until XX:20)
 
-* ## Uniformity Analysis \- Account for break if expression uniformity [\#5277](https://github.com/gpuweb/gpuweb/issues/5277)
+## Uniformity Analysis \- Account for break if expression uniformity [\#5277](https://github.com/gpuweb/gpuweb/issues/5277)
 
 * DN: Ran through Tint and confirmed it's rejected saying the condition is non-uniform and thus non-uniform control flow reaching barrier. Discussion on how it happens. JP pointed out we add the edge already in Tint. Squinted at spec and deduced that the edge is missing because the CF' around the expression embodies the fact the evaluation of the expression induced non-uniform control flow or not. The Value node V represents if the value is non-uniform or not. Those are 2 separate things. The information from the value does not propagate outside the loop. That's my 75% confidence statement of whats going on. Want to do some more deliberation but leaning towards the issue is right and we should modify the spec as suggested.  
 * JB: Next step, let DN finish looking and we'll get a PR  
 * DN: Will confirm with JP and AB and make sure we have a consensus. Balls in my court.
 
-* ## Reintroduce source maps [\#4844](https://github.com/gpuweb/gpuweb/issues/4844)
+## Reintroduce source maps [\#4844](https://github.com/gpuweb/gpuweb/issues/4844)
 
 * JB: Last week, talked briefly but a lot of issue updates. Identified what we want, devtools and console to let devs use errors relative to source they wrote. Question is how much do we need to be involved. What does WebGPU itself need to do. Lots of discussion. gmann comment that explains a whole bunch of stuff which begins "just as a point of reference". Great background. Think we all agree that webgpu implementations themselves do not need to be fetching source maps, parsing source maps or applying source maps. CompilationInfo should always just give positions within the WGSL that was presented to theAPI. We, as a spec committee, don't need to be involved in applying the info. Question is, what do we need to do to allow devtools to apply post-facto. Gmann shows what v8 does for javascript. V8 errors are not source mapped but the console magically maps it for you and the debugger does the same. Remaining discussion is what plumbing is needed to help devtools do that.  
 * LM: Sounds basically right. One question to ask is, here we're talking about source maps that come from a transpiler and so we want the user to be able to see the user errors from WGPU or Tint in the transpiled source. In the back of mind is someday we might want to have errors show up in the spir-v. Er, source maps show up in the spirv or equivalent backend so that some downstream tool could see the original source.  
@@ -32,14 +32,14 @@
 * DN: What about equality testing. Two shader modules, that dedup on the backend so it ends up being different from what the application layer is tracking. Full of questions.   
 * JB: Basically agreed there would be some kind of comment but don't necessarily think we need to be in the WGSL spec, so discussion is in the API side.
 
-* ## Handling dynamic Metal maxThreadsPerThreadgroup [\#5315](https://github.com/gpuweb/gpuweb/issues/5315)
+## Handling dynamic Metal maxThreadsPerThreadgroup [\#5315](https://github.com/gpuweb/gpuweb/issues/5315)
 
 * DN: Sounds like impl issue, no spec changes required  
 * JP: Maybe discussion around issue, but can wait.
 
 # ⚖️ Discussions
 
-* ## Proposal to add subgroup\_id built-in value [\#5332](https://github.com/gpuweb/gpuweb/pull/5332)
+## Proposal to add subgroup\_id built-in value [\#5332](https://github.com/gpuweb/gpuweb/pull/5332)
 
 * JB: Mozilla thoughts, as proposal lets take PR. Great PR to go into. Corentin and I are enthusiastic to land proposals and then make issues against the proposal. Better use of github to have conversations.  
 * AB: Main question, enable vs language extension. Don't know, what do people want?  
@@ -72,7 +72,7 @@
 * DN: Don't know, as slow as sorting by the number of subgroups, i think. Something like that. Will take as homework.  
 * JB: Sounds like, we're good taking proposal and then we can make issues for these discussions.
 
-* ## Proposal for subgroup matrix feature [\#5335](https://github.com/gpuweb/gpuweb/pull/5335#top)
+## Proposal for subgroup matrix feature [\#5335](https://github.com/gpuweb/gpuweb/pull/5335#top)
 
   * Key changes from what's in the doc in the Dawn source tree:  
     * change name of the extension  
