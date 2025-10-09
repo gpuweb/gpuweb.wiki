@@ -10,6 +10,11 @@
 - [Meetings](https://github.com/gpuweb/gpuweb/wiki/Meetings)
 - [Workflow](https://github.com/gpuweb/gpuweb/wiki/Workflow)
 
+Reference docs:
+
+- [Implementation Status](https://github.com/gpuweb/gpuweb/wiki/Implementation-Status)
+- [System Requirements](https://github.com/gpuweb/gpuweb/wiki/System-Requirements)
+
 ## Minutes
 
 Also see Google Drive directories with raw minutes for:
