@@ -1,4 +1,6 @@
-This is a reference for the current *known* minimum **OS and hardware** requirements of the *current* draft of the WebGPU specification. Older WebGPU specifications may have lower requirements - for example, we can raise the minimum macOS version when evergreen browsers stop shipping new versions on older OS versions.
+This is a reference for the current *known* minimum **OS and hardware** requirements of the *current* draft of the WebGPU specification. This is not a requirement; individual browsers may have their own, higher requirements, or block driver versions that are known to be broken.
+
+Older WebGPU specifications may have lower requirements - for example, we may raise minimum macOS version when evergreen browsers stop shipping new versions on older OS versions.
 
 (Note, *native, non-web-exposed* WebGPU implementations aren't beholden any minimum requirements here, or to the standard. So they may support older or less capable devices with feature emulation or compatibility gaps compared to the official spec.)
 
