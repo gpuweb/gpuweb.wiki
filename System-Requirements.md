@@ -1,4 +1,4 @@
-This is a reference for the current *known* minimum **OS and hardware** requirements of the *current* draft of the WebGPU specification. This is not a requirement; individual browsers may have their own, higher requirements, or block driver versions that are known to be broken.
+This is a reference for the current *known* minimum **OS and hardware** requirements of the *current* draft of the WebGPU specification. Supporting all such devices is **not a requirement**; individual browsers may have their own, higher requirements, or block driver versions that are known to be broken.
 
 Older WebGPU specifications may have lower requirements - for example, we may raise minimum macOS version when evergreen browsers stop shipping new versions on older OS versions.
 
