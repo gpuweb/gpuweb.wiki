@@ -1,3 +1,19 @@
+# Administrivia
+
+* November 11, 2025 (next Tuesday) is a holiday in the US, so we should plan our next meeting for November 18\.  
+* Tuesday, November 25, 2025 is not a holiday, but US Thanksgiving is that Thursday  
+* \[bindless\] Add the proposed WGSL additions [\#5380](https://github.com/gpuweb/gpuweb/issues/5380)  
+  * JimB: procedural question: I expect Corentin to put bindless on the agenda for the next API meeting. It seems to me that the WGSL features are tightly connected to the rest of the bindless design, so the conversation will be easiest if we don’t split it across two committees, and we should actually cover both WGSL and API bindless stuff in the API meetings.  
+  * DS: Does that mean filterable/non-filterable as well?  
+  * JimB: Expect to keep that here.  
+* Today’s agenda is a bit thin, but I wanted to give members time to read \#5423 thoroughly.
+
+# FYIs and notable offline merges
+
+* Add buffer-view proposal (\#5400)  
+* Language feature for relaxing uniform address space layout (\#5347)  
+* Subgroup\_id ([\#5416](https://github.com/gpuweb/gpuweb/pull/5416)) and cts ([\#4487](https://github.com/gpuweb/cts/pull/4487))
+
 # ⏳ Timeboxes (until XX:20)
 
 ## WGSL Proposal for fragment depth (less, greater, any) [\#5342](https://github.com/gpuweb/gpuweb/issues/5342)
