@@ -30,9 +30,9 @@ This page shows the current implementation status of WebGPU in browsers.
 
 ## Firefox - based on [wgpu](https://github.com/gfx-rs/wgpu)
 
-| Windows | Mac (Apple Silicon) | Linux | Android |
-|:---|:---|:---|:---|
-| ✅ [141][fx141] ([blog post][fx141blog]) | ✅ [145][fx145] on macOS 26+ | 👷 Nightly <sup>1</sup> | 👷 Work in progress <sup>1</sup> |
+| Windows | Mac (Apple Silicon) | Mac (x64) | Linux | Android |
+|:---|:---|:---|:---|:---|
+| ✅ [141][fx141] ([blog post][fx141blog]) | ✅ [145][fx145] on macOS 26+ | 👷 Nightly <sup>1</sup> | 👷 Nightly <sup>1</sup> | 👷 Work in progress <sup>1</sup> |
 
 - <sup>1</sup> Mozilla expects to ship on Mac and Linux in the coming months, with Android coming later.
 
