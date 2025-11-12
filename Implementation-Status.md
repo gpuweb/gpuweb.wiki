@@ -11,14 +11,15 @@ This page shows the current implementation status of WebGPU in browsers.
 ### Reporting Implementation Issues (bugs, implementation requests, etc.)
 
 1. Test in the latest pre-release browser version to see if the issue is still present.
-1. Search to see if you can find an issue already filed: [Chromium/Dawn][bugs-cr], [Firefox][bugs-fx] / [wgpu][bugs-wgpu], [Safari/WebKit][bugs-wk]
-1. File a bug: [Chromium/Dawn][bug-cr], [Firefox][bug-fx], [Safari][bug-wk]
+1. Search to see if you can find an issue already filed, then file a bug.
+    - Chromium/Dawn: [Search bugs][bugs-cr], [File a new bug][bug-cr]
+    - Firefox: [Search/file Firefox bugs][bug-fx], [Search wgpu bugs][bugs-wgpu]
+    - Safari: [Search WebKit bugs][bugs-wk], [File a new bug][bug-wk]
 
 [bugs-cr]: https://issues.chromium.org/savedsearches/6760928
 [bug-cr]: https://issues.chromium.org/issues/new?noWizard=true&component=1456980
-[bugs-fx]: https://bugzilla.mozilla.org/buglist.cgi?product=Core&component=Graphics%3A%20WebGPU
-[bugs-wgpu]: https://github.com/gfx-rs/wgpu/issues
 [bug-fx]: https://bugzilla.mozilla.org/enter_bug.cgi?format=guided&product=Core&component=Graphics%3A+WebGPU
+[bugs-wgpu]: https://github.com/gfx-rs/wgpu/issues
 [bugs-wk]: https://bugs.webkit.org/buglist.cgi?component=WebGPU&list_id=12728327&product=WebKit&resolution=---
 [bug-wk]: https://bugs.webkit.org/enter_bug.cgi?product=WebKit&component=WebGPU
 
