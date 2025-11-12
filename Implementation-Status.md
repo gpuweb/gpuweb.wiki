@@ -8,27 +8,37 @@ This page shows the current implementation status of WebGPU in browsers.
 <br>
 [Chrome Canary](http://chrome.com/canary) - [Edge Canary](https://www.microsoftedgeinsider.com/en-us/download) - [Firefox Nightly](https://www.firefox.com/en-US/channel/desktop/) - [Safari Technology Preview](https://developer.apple.com/safari/technology-preview/)
 
-## Chromium (Chrome, Edge, etc.) - based on [Dawn](https://github.com/google/dawn)
+### Reporting Implementation Issues (bugs, implementation requests, etc.)
+
+1. Test in the latest pre-release browser version to see if the issue is still present.
+1. Search to see if you can find an issue already filed: [Chromium/Dawn][bugs-cr], [Firefox][bugs-fx] / [wgpu][bugs-wgpu], [Safari/WebKit][bugs-wk]
+1. File a bug: [Chromium/Dawn][bug-cr], [Firefox][bug-fx], [Safari][bug-wk]
+
+[bugs-cr]: https://issues.chromium.org/savedsearches/6760928
+[bug-cr]: https://issues.chromium.org/issues/new?noWizard=true&component=1456980
+[bugs-fx]: https://bugzilla.mozilla.org/buglist.cgi?product=Core&component=Graphics%3A%20WebGPU
+[bugs-wgpu]: https://github.com/gfx-rs/wgpu/issues
+[bug-fx]: https://bugzilla.mozilla.org/enter_bug.cgi?format=guided&product=Core&component=Graphics%3A+WebGPU
+[bugs-wk]: https://bugs.webkit.org/buglist.cgi?component=WebGPU&list_id=12728327&product=WebKit&resolution=---
+[bug-wk]: https://bugs.webkit.org/enter_bug.cgi?product=WebKit&component=WebGPU
+
+## Chromium (Chrome, Edge, etc.)
 
 | Mac, Windows (x86/x64), ChromeOS | Android | Linux | Windows (ARM64) |
 |:---|:---|:---|:---|
 | ✅ [113][cr113] | ✅ [121][cr121] | 👷 Behind a flag <sup>1</sup> | 👷 Behind a flag <sup>2</sup> |
 
-- <sup>1</sup> Linux requires launching the browser from the command line with:<br>
-  `--enable-unsafe-webgpu --ozone-platform=x11 --use-angle=vulkan --enable-features=Vulkan,VulkanFromANGLE`<br>
-  (Make sure your graphics drivers are up-to-date! If it still doesn't work, comment on [#5022](https://github.com/gpuweb/gpuweb/issues/5022).)
-- <sup>2</sup> Windows ARM64 requires `chrome://flags/#enable-unsafe-webgpu` or the `--enable-unsafe-webgpu` command line flag.
+- <details><summary><sup>1</sup> How to enable on Linux:</summary> Requires launching the browser from the command line with:<br><code>--enable-unsafe-webgpu --ozone-platform=x11 --use-angle=vulkan --enable-features=Vulkan,VulkanFromANGLE</code><br>(Make sure your graphics drivers are up-to-date! If it still doesn't work, comment on <a href="https://github.com/gpuweb/gpuweb/issues/5022">#5022</a>.)
+</details>
+
+- <details><summary><sup>2</sup> How to enable on Windows ARM64:</summary> Requires <code>chrome://flags/#enable-unsafe-webgpu</code> or the <code>--enable-unsafe-webgpu</code> command line flag.</details>
 
 [cr113]: https://developer.chrome.com/blog/new-in-webgpu-113
 [cr121]: https://developer.chrome.com/blog/new-in-webgpu-121
 
-### Reporting Bugs
+Implementation based on the [Dawn](https://github.com/google/dawn) C++ project.
 
-- Verify the issue is still present in [Chrome Canary](http://chrome.com/canary) or [Edge Canary](https://www.microsoftedgeinsider.com/en-us/download).
-- Search for bugs in the [WebGPU-related components in the Chromium/Dawn/Tint issue tracker](https://issues.chromium.org/savedsearches/6760928).
-- File new bugs [here](https://issues.chromium.org/issues/new?noWizard=true&component=1456980).
-
-## Firefox - based on [wgpu](https://github.com/gfx-rs/wgpu)
+## Firefox
 
 | Windows | Mac (Apple Silicon) | Mac (x64) | Linux | Android |
 |:---|:---|:---|:---|:---|
@@ -42,11 +52,7 @@ This page shows the current implementation status of WebGPU in browsers.
 [fx141blog]: https://mozillagfx.wordpress.com/2025/07/15/shipping-webgpu-on-windows-in-firefox-141/
 [fx145]: https://www.firefox.com/en-US/firefox/145.0/releasenotes/
 
-### Reporting Bugs
-
-- Verify the issue is still present in [Firefox Nightly](https://www.firefox.com/en-US/channel/desktop/).
-- Search for bugs in the [Graphics: WebGPU](https://bugzilla.mozilla.org/buglist.cgi?product=Core&component=Graphics%3A%20WebGPU) component in Bugzilla and [in the wgpu project](https://github.com/gfx-rs/wgpu/issues).
-- File bugs in Bugzilla.
+Implementation based on the [wgpu](https://github.com/gfx-rs/wgpu) Rust project.
 
 ## Safari
 
@@ -56,15 +62,11 @@ This page shows the current implementation status of WebGPU in browsers.
 
 In macOS Tahoe 26, iOS 26, iPadOS 26, and visionOS 26, WebGPU is supported and enabled by default.
 
-### Reporting Bugs
-
-- Verify the issue is still present in [Safari Technology Preview](https://developer.apple.com/safari/technology-preview/).
-- Search for bugs in the [WebGPU](https://bugs.webkit.org/enter_bug.cgi?product=WebKit&component=WebGPU) component in WebKit.
-- Please file any bugs, suggestions, or missing optional feature requests, above.
-
-## Servo - based on [wgpu](https://github.com/gfx-rs/wgpu)
+## Servo
 
 Work [in progress](https://github.com/servo/servo/projects/24), enabled by "dom.webgpu.enabled" pref.
+
+Implementation based on the [wgpu](https://github.com/gfx-rs/wgpu) Rust project.
 
 ---
 
