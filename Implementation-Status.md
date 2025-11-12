@@ -29,11 +29,9 @@ Chromium's implementation is based on the [Dawn](https://github.com/google/dawn)
 
 ## Firefox
 
-| Windows | Mac | Linux | Android |
+| Windows | Mac (Apple Silicon) | Linux | Android |
 |---|---|---|---|
-| ✅ 141 | 👷 Nightly <sup>1</sup> | 👷 Nightly <sup>1</sup> | 👷 Work in progress <sup>1</sup> |
-
-WebGPU was enabled on Windows in Firefox 141, which was released on 2025-7-22. The Mozilla graphics team published a [blog post][fx141] about it.
+| ✅ 141 (2025-07-22, [blog post][fx141]) | ✅ 145 ([2025-11-11][fx145]) on macOS 26+ | 👷 Nightly <sup>1</sup> | 👷 Work in progress <sup>1</sup> |
 
 - <sup>1</sup> Mozilla expects to ship on Mac and Linux in the coming months, with Android coming later.
 
@@ -42,6 +40,7 @@ WebGPU was enabled on Windows in Firefox 141, which was released on 2025-7-22. T
 Firefox's implementation is based on the [wgpu](https://github.com/gfx-rs/wgpu) project.
 
 [fx141]: https://mozillagfx.wordpress.com/2025/07/15/shipping-webgpu-on-windows-in-firefox-141/
+[fx145]: https://www.firefox.com/en-US/firefox/145.0/releasenotes/
 
 ### Reporting Bugs
 
