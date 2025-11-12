@@ -8,18 +8,19 @@ This page shows the current implementation status of WebGPU in browsers.
 <br>
 [Chrome Canary](http://chrome.com/canary) - [Edge Canary](https://www.microsoftedgeinsider.com/en-us/download) - [Firefox Nightly](https://www.firefox.com/en-US/channel/desktop/) - [Safari Technology Preview](https://developer.apple.com/safari/technology-preview/)
 
-## Chromium (Chrome, Edge, etc.)
+## Chromium (Chrome, Edge, etc.) - based on [Dawn](https://github.com/google/dawn)
 
-| Mac | Windows x86/x64 | ChromeOS | Android | Linux | Windows ARM64 |
-|---|---|---|---|---|---|
-| ✅ 113 | ✅ 113 | ✅ 113 | ✅ 121 | 👷 Behind a flag <sup>1</sup> | 👷 Behind a flag <sup>2</sup> |
+| Mac, Windows (x86/x64), ChromeOS | Android | Linux | Windows (ARM64) |
+|:---|:---|:---|:---|
+| ✅ [113][cr113] | ✅ [121][cr121] | 👷 Behind a flag <sup>1</sup> | 👷 Behind a flag <sup>2</sup> |
 
 - <sup>1</sup> Linux requires launching the browser from the command line with:<br>
   `--enable-unsafe-webgpu --ozone-platform=x11 --use-angle=vulkan --enable-features=Vulkan,VulkanFromANGLE`<br>
   (Make sure your graphics drivers are up-to-date! If it still doesn't work, comment on [#5022](https://github.com/gpuweb/gpuweb/issues/5022).)
 - <sup>2</sup> Windows ARM64 requires `chrome://flags/#enable-unsafe-webgpu` or the `--enable-unsafe-webgpu` command line flag.
 
-Chromium's implementation is based on the [Dawn](https://github.com/google/dawn) project.
+[cr113]: https://developer.chrome.com/blog/new-in-webgpu-113
+[cr121]: https://developer.chrome.com/blog/new-in-webgpu-121
 
 ### Reporting Bugs
 
@@ -27,19 +28,18 @@ Chromium's implementation is based on the [Dawn](https://github.com/google/dawn)
 - Search for bugs in the [WebGPU-related components in the Chromium/Dawn/Tint issue tracker](https://issues.chromium.org/savedsearches/6760928).
 - File new bugs [here](https://issues.chromium.org/issues/new?noWizard=true&component=1456980).
 
-## Firefox
+## Firefox - based on [wgpu](https://github.com/gfx-rs/wgpu)
 
 | Windows | Mac (Apple Silicon) | Linux | Android |
-|---|---|---|---|
-| ✅ 141 (2025-07-22, [blog post][fx141]) | ✅ 145 ([2025-11-11][fx145]) on macOS 26+ | 👷 Nightly <sup>1</sup> | 👷 Work in progress <sup>1</sup> |
+|:---|:---|:---|:---|
+| ✅ [141][fx141] ([blog post][fx141blog]) | ✅ [145][fx145] on macOS 26+ | 👷 Nightly <sup>1</sup> | 👷 Work in progress <sup>1</sup> |
 
 - <sup>1</sup> Mozilla expects to ship on Mac and Linux in the coming months, with Android coming later.
 
   WebGPU is [enabled by default](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Experimental_features#webgpu_api) in [Nightly](https://nightly.mozilla.org/) Firefox builds on Linux and Mac, but not on Android.
 
-Firefox's implementation is based on the [wgpu](https://github.com/gfx-rs/wgpu) project.
-
-[fx141]: https://mozillagfx.wordpress.com/2025/07/15/shipping-webgpu-on-windows-in-firefox-141/
+[fx141]: https://www.firefox.com/en-US/firefox/141.0/releasenotes/
+[fx141blog]: https://mozillagfx.wordpress.com/2025/07/15/shipping-webgpu-on-windows-in-firefox-141/
 [fx145]: https://www.firefox.com/en-US/firefox/145.0/releasenotes/
 
 ### Reporting Bugs
@@ -51,7 +51,7 @@ Firefox's implementation is based on the [wgpu](https://github.com/gfx-rs/wgpu) 
 ## Safari
 
 | macOS | iOS/iPadOS | visionOS |
-|---|---|---|
+|:---|:---|:---|
 | ✅ 26 | ✅ 26 | ✅ 26 |
 
 In macOS Tahoe 26, iOS 26, iPadOS 26, and visionOS 26, WebGPU is supported and enabled by default.
@@ -62,9 +62,7 @@ In macOS Tahoe 26, iOS 26, iPadOS 26, and visionOS 26, WebGPU is supported and e
 - Search for bugs in the [WebGPU](https://bugs.webkit.org/enter_bug.cgi?product=WebKit&component=WebGPU) component in WebKit.
 - Please file any bugs, suggestions, or missing optional feature requests, above.
 
-## Servo
-
-Like Firefox, Servo's implementation is based on the [WGPU](https://github.com/gfx-rs/wgpu) project.
+## Servo - based on [wgpu](https://github.com/gfx-rs/wgpu)
 
 Work [in progress](https://github.com/servo/servo/projects/24), enabled by "dom.webgpu.enabled" pref.
 
