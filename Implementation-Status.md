@@ -1,7 +1,5 @@
 # Implementation Status
 
-This page shows the current implementation status of WebGPU in browsers.
-
 **🌐🌐 For general WebGPU information and resources, visit [webgpu.org](https://webgpu.org). 🌐🌐**
 
 **👷👷 Developers are highly recommended to test regularly against pre-release versions in order to catch issues before they reach users! 👷👷**
