@@ -27,12 +27,7 @@ This page shows the current implementation status of WebGPU in browsers.
 
 | Mac, Windows (x86/x64), ChromeOS | Android | Linux | Windows (ARM64) |
 |:---|:---|:---|:---|
-| ✅ [113][cr113] | ✅ [121][cr121] | 👷 Behind a flag <sup>1</sup> | 👷 Behind a flag <sup>2</sup> |
-
-- <details><summary><sup>1</sup> How to enable on Linux:</summary> Requires launching the browser from the command line with:<br><code>--enable-unsafe-webgpu --ozone-platform=x11 --use-angle=vulkan --enable-features=Vulkan,VulkanFromANGLE</code><br>(Make sure your graphics drivers are up-to-date! If it still doesn't work, comment on <a href="https://github.com/gpuweb/gpuweb/issues/5022">#5022</a>.)
-</details>
-
-- <details><summary><sup>2</sup> How to enable on Windows ARM64:</summary> Requires <code>chrome://flags/#enable-unsafe-webgpu</code> or the <code>--enable-unsafe-webgpu</code> command line flag.</details>
+| ✅ [113][cr113] | ✅ [121][cr121] | <details><summary>👷 Behind a flag</summary> Requires launching the browser from the command line with:<br><code>--enable-unsafe-webgpu --ozone-platform=x11 --use-angle=vulkan --enable-features=Vulkan,VulkanFromANGLE</code><br>(Make sure your graphics drivers are up-to-date! If it still doesn't work, comment on <a href="https://github.com/gpuweb/gpuweb/issues/5022">#5022</a>.)</details> | <details><summary>👷 Behind a flag</summary> Requires <code>chrome://flags/#enable-unsafe-webgpu</code> or the <code>--enable-unsafe-webgpu</code> command line flag.</details> |
 
 [cr113]: https://developer.chrome.com/blog/new-in-webgpu-113
 [cr121]: https://developer.chrome.com/blog/new-in-webgpu-121
@@ -43,11 +38,10 @@ Implementation based on the [Dawn](https://github.com/google/dawn) C++ project.
 
 | Windows | Mac (Apple Silicon) | Mac (x64) | Linux | Android |
 |:---|:---|:---|:---|:---|
-| ✅ [141][fx141] ([blog post][fx141blog]) | ✅ [145][fx145] on macOS 26+ | 👷 Nightly <sup>1</sup> | 👷 Nightly <sup>1</sup> | 👷 Work in progress <sup>1</sup> |
+| ✅ [141][fx141] ([blog post][fx141blog]) | ✅ [145][fx145] on macOS 26+ | 👷 Nightly <sup>1</sup> | 👷 Nightly <sup>1</sup> | 👷 Behind a flag <sup>2</sup> |
 
-- <sup>1</sup> Mozilla expects to ship on Mac and Linux in the coming months, with Android coming later.
-
-  WebGPU is [enabled by default](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Experimental_features#webgpu_api) in [Nightly](https://nightly.mozilla.org/) Firefox builds on Linux and Mac, but not on Android.
+- <sup>1</sup> Enabled by default in Nightly, but not Stable/Beta. Mozilla expects to ship on Linux, in 2026. Mac x64 is TBD.
+- <sup>2</sup> Disabled by default. Set the `about:config` setting `gfx.webgpu.ignore-blocklist` to enable. Mozilla expects to do work on Android in 2026.
 
 [fx141]: https://www.firefox.com/en-US/firefox/141.0/releasenotes/
 [fx141blog]: https://mozillagfx.wordpress.com/2025/07/15/shipping-webgpu-on-windows-in-firefox-141/
