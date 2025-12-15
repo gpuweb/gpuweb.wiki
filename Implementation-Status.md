@@ -25,10 +25,13 @@
 
 | Mac, Windows (x86/x64), ChromeOS | Android | Linux | Windows (ARM64) |
 |:---|:---|:---|:---|
-| ✅ [113][cr113] | ✅ [121][cr121] | <details><summary>👷 Behind a flag</summary> Requires launching the browser from the command line with:<br><code>--enable-unsafe-webgpu --ozone-platform=x11 --use-angle=vulkan --enable-features=Vulkan,VulkanFromANGLE</code><br>(Make sure your graphics drivers are up-to-date! If it still doesn't work, comment on <a href="https://github.com/gpuweb/gpuweb/issues/5022">#5022</a>.)</details> | <details><summary>👷 Behind a flag</summary> Requires <code>chrome://flags/#enable-unsafe-webgpu</code> or the <code>--enable-unsafe-webgpu</code> command line flag.</details> |
+| ✅ [113][cr113] | ✅ [121][cr121] | 🔜 Intel Gen12+: [144 Beta (Stable 2025-01-13)][cr144]<br><br><details><summary>👷 Others: Behind a flag</summary> Requires launching the browser from the command line with:<br><code>--enable-unsafe-webgpu --ozone-platform=x11 --use-angle=vulkan --enable-features=Vulkan,VulkanFromANGLE</code><br>(Make sure your graphics drivers are up-to-date! If it still doesn't work, comment on <a href="https://github.com/gpuweb/gpuweb/issues/5022">#5022</a>.)</details> | <details><summary>👷 Behind a flag</summary> Requires <code>chrome://flags/#enable-unsafe-webgpu</code> or the <code>--enable-unsafe-webgpu</code> command line flag.</details> |
 
 [cr113]: https://developer.chrome.com/blog/new-in-webgpu-113
 [cr121]: https://developer.chrome.com/blog/new-in-webgpu-121
+[cr144]: https://crbug.com/442791440
+
+<!-- TODO: update cr144 to point to blog when available -->
 
 Implementation based on the [Dawn](https://github.com/google/dawn) C++ project.
 
