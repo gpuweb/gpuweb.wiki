@@ -22,6 +22,10 @@ Also see Google Drive directories with raw minutes for:
 - [GPU Web meetings](https://drive.google.com/drive/folders/0B6yb23j9HAmDSDNTcWM0a0lxRU0?resourcekey=0-XPJFvypVCQaKRvC0kgMhDg)
 - [WGSL meetings](https://drive.google.com/drive/folders/1VWJ8tQx6lSLu3hNlNpJrZguk6vLVnoVq)
 
+### 2026
+
+- [[GPU Web 2026‐01‐06 WGSL]]
+
 ### 2025
 
 - [[GPU Web 2025‐12‐10]]
