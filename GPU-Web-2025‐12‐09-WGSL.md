@@ -1,3 +1,19 @@
+### 📋 Attendance
+
+* Apple  
+  * **Mike Wyrzykowski**  
+* Google  
+  * **Alan Baker**  
+  * **David Neto**  
+  * **James Price**  
+  * **Peter McNeeley**  
+  * **Ryan Harrison**  
+* Microsoft  
+  * **Rafael Cintron**  
+* Mozilla  
+  * **Jim Blandy**  
+* **Mehmet Oguz Derin**
+
 ### FYIs and notable offline merges
 
 * \[david\] Landed: Relax uniformity rules when loop bodies have return, or always break or always return  
