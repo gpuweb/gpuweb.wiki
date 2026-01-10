@@ -1,3 +1,22 @@
+# Attendance
+
+ WIP, the list of all the people invited to the meeting. **In bold, the people that have been seen in the meeting:**
+
+* Apple  
+  * **Mike Wyrzykowski**  
+* Google  
+  * **Alan Baker**  
+  * **David Neto**  
+  * **James Price**  
+  * **Peter McNeeley**  
+* Microsoft  
+  * **Rafael Cintron**  
+* Mozilla  
+  * **Jim Blandy**  
+* WESL  
+  * **Lee Mighdoll**  
+* **Connor Fitzgerald**
+
 ## Add proposal for explicit binding layout parameters. [\#5353](https://github.com/gpuweb/gpuweb/issues/5353), [\#5354](https://github.com/gpuweb/gpuweb/pull/5354)
 
 * DN: Companion to bindless, and to a previous discussion about auto-binding layout. Has to make default choices about texture that are filterable vs samplers that are filtering. No way for shader to express that it is not in a given corner of the space. This proposal puts that information into the shaders by adding another field to the texture/sampler type declarations. Went through a couple of discussion (e.g. attributes vs not), landed on something embedded in the type system. Ready for other people to take a look, but not a firm design statement from Google yet. For bindless, need to avoid UB when loading a texture/sampler from an array, needing to validate that texture/sampler modes match.  
