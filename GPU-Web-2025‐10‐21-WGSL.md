@@ -1,3 +1,21 @@
+# Attendance
+
+* Apple  
+  * **Mike Wyrzykowski**  
+* Google  
+  * **Alan Baker**  
+  * **dan sinclair**  
+  * **David Neto**  
+  * **James Price**  
+  * **Peter McNeeley**  
+  * **Ryan Harrison**  
+* Mozilla  
+  * **Jim Blandy**  
+* WESL  
+  * **Lee Mighdoll**  
+* **Connor Fitzgerald**  
+* **Mehmet Oguz Derin**
+
 ## Add buffer-view proposal [\#5400](https://github.com/gpuweb/gpuweb/pull/5400)
 
 * JB: Pull request to add proposal, bias to accept and then continue discussion in issues.  
