@@ -1,5 +1,21 @@
 [Google Doc for these minutes](https://docs.google.com/document/d/1kTmVO9okQZOotWtCNDzRaF-rPXgyIVJ-u5PEe7rnjQc/edit?tab=t.0)
 
+# Attendance
+
+* Apple  
+  * **Mike Wyrzykowski**  
+* Google  
+  * **dan sinclair**  
+  * **David Neto**  
+  * **James Price**  
+  * **Peter McNeeley**  
+  * **Ryan Harrison**  
+* Mozilla  
+  * **Jim Blandy**  
+* WESL  
+  * **Lee Mighdoll**  
+  * **Stefan Brandmair (Stefnotch)**
+
 ### FYIs and notable offline merges
 
 * Stefnotch says: “Hello, [wgsl-analyzer](https://github.com/wgsl-analyzer/wgsl-analyzer) is pretty usable now. Please tell us about all issues you find, and help us prioritize features.”  
