@@ -1,3 +1,22 @@
+# Attendance
+
+* Apple  
+  * **Mike Wyrzykowski**  
+* Google  
+  * **Alan Baker**  
+  * **dan sinclair**  
+  * **David Neto**  
+  * **James Price**  
+  * **Peter McNeeley**  
+  * **Ryan Harrison**  
+* Microsoft  
+  * **Rafael Cintron**  
+* Mozilla  
+  * **Jim Blandy**  
+* WESL  
+  * **Lee Mighdoll**  
+* **Mehmet Oguz Derin**
+
 # ⏳ Timeboxes (until XX:20)
 
 ## Uniformity Analysis \- Account for break if expression uniformity [\#5277](https://github.com/gpuweb/gpuweb/issues/5277)
