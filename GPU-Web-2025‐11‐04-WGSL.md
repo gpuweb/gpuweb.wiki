@@ -1,3 +1,23 @@
+# Attendance
+
+ WIP, the list of all the people invited to the meeting. **In bold, the people that have been seen in the meeting:**
+
+* Apple  
+  * **Mike Wyrzykowski**  
+* Google  
+  * **Alan Baker**  
+  * **Dan Sinclair**  
+  * **David Neto**  
+  * **James Price**  
+  * **Peter McNeeley**  
+  * **Ryan Harrison**  
+* Microsoft  
+  * **Rafael Cintron**  
+* Mozilla  
+  * **Jim Blandy**  
+* WESL  
+  * **Stefan Brandmair (Stefnotch)**
+
 # Administrivia
 
 * November 11, 2025 (next Tuesday) is a holiday in the US, so we should plan our next meeting for November 18\.  
