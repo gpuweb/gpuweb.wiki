@@ -1,3 +1,22 @@
+# Attendance
+
+* Apple  
+  * **Mike Wyrzykowski**  
+* Google  
+  * **Alan Baker**  
+  * **dan sinclair**  
+  * **David Neto**  
+  * **James Price**  
+  * **Kai Ninomiya**  
+  * **Peter McNeeley**  
+  * **Ryan Harrison**  
+*   
+* Microsoft  
+  * **Rafael Cintron**  
+* Mozilla  
+  * **Jim Blandy**  
+* **Mehmet Oguz Derin**
+
 # ⏳ Timeboxes (until XX:15)
 
 ## Allow lets of textures and samplers [\#5389](https://github.com/gpuweb/gpuweb/pull/5389)
