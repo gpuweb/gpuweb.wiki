@@ -1,3 +1,15 @@
+# Attendance
+
+* Google  
+  * **Alan Baker**  
+  * **dan sinclair**  
+  * **David Neto**  
+  * **James Price**  
+  * **Natalie Chouinard**  
+* Mozilla  
+  * **Jim Blandy**  
+* **Mehmet Oguz Derin**
+
 # Administrivia
 
 * Should we have an APAC meeting sometime soon?  
