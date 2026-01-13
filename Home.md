@@ -24,44 +24,12 @@ Also see Google Drive directories with raw minutes for:
 
 ### 2026
 
+- [[GPU Web 2026‐01‐07]]
 - [[GPU Web 2026‐01‐06 WGSL]]
-
-### 2025
-
-- [[GPU Web 2025‐12‐10]]
-- [[GPU Web 2025‐12‐09 WGSL]]
-- [[GPU Web 2025‐11‐19]]
-- [[GPU Web 2025‐11‐18 WGSL]]
-- [[GPU Web 2025‐11‐05]]
-- [[GPU Web 2025‐11‐04 WGSL]]
-- [[GPU Web 2025‐10‐29]]
-- [[GPU Web 2025‐10‐28 WGSL]]
-- [[GPU Web 2025‐10‐21 WGSL]]
-- [[GPU Web 2025‐10-15]]
-- [[GPU Web 2025‐10‐14 WGSL]]
-- [[GPU Web 2025‐10-08]]
-- [[GPU Web 2025‐10‐07 WGSL]]
-- [[GPU Web 2025‐10-01]]
-- [[GPU Web 2025‐09‐30 WGSL]]
-- [[GPU Web 2025-09-16/17 F2F|GPU-Web-2024-09-F2F]]
-- [[GPU Web 2025-08-20|GPU-Web-2025-08-20]]
-- [[GPU Web 2025-07-30|GPU-Web-2025-07-30]]
-- [[GPU Web 2025-07-16|GPU-Web-2025-07-16]]
-- [[GPU Web 2025-06-18|GPU-Web-2025-06-18]]
-- [[GPU Web 2025-05-28|GPU-Web-2025-05-28]]
-- [[GPU Web 2025-05-14|GPU-Web-2025-05-14]]
-- [[GPU Web 2025-04-30|GPU-Web-2025-04-30]]
-- [[GPU Web 2025-04-23|GPU-Web-2025-04-23]]
-- [[GPU Web 2025-04-09|GPU-Web-2025-04-09]]
-- [[GPU Web 2025-03-25|GPU-Web-2025-03-25]]
-- [[GPU Web 2025-03-19|GPU-Web-2025-03-19]]
-- [[GPU Web 2025-03-05|GPU-Web-2025-03-05]]
-- [[GPU Web 2025-02-19|GPU-Web-2025-02-19]]
-- [[GPU Web 2025-01-29|GPU-Web-2025-01-29]]
-- [[GPU Web 2025-01-22|GPU-Web-2025-01-22]]
 
 ### Previous years
 
+- [[Minutes for 2025]]
 - [[Minutes for 2024]]
 - [[Minutes for 2023]]
 - [[Minutes for 2022]]
