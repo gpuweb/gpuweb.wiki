@@ -43,7 +43,7 @@ Implementation based on the [Dawn](https://github.com/google/dawn) C++ project.
 | ✅ [141][fx141] ([blog post][fx141blog]) | ✅ [145][fx145] | 👷 Nightly <sup>1</sup> | 👷 Nightly <sup>1</sup> | 👷 Behind a flag <sup>2</sup> |
 
 - <sup>1</sup> Enabled by default in Nightly, but not Stable/Beta. Mozilla expects to ship on Linux, in 2026. Additional Mac platforms are TBD.
-- <sup>2</sup> Disabled by default. Set the `about:config` setting `gfx.webgpu.ignore-blocklist` to enable. Mozilla expects to do work on Android in 2026.
+- <sup>2</sup> Disabled by default. Use Firefox Beta or Nightly and set the `about:config` setting `gfx.webgpu.ignore-blocklist` to enable. Mozilla expects to do work on Android in 2026.
 
 [fx141]: https://www.firefox.com/en-US/firefox/141.0/releasenotes/
 [fx141blog]: https://mozillagfx.wordpress.com/2025/07/15/shipping-webgpu-on-windows-in-firefox-141/
