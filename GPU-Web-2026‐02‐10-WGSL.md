@@ -1,9 +1,6 @@
 **Chair:** JB  
 **Scribes:**  DS, DN  
 **Time:** Tuesday **8-9pm** Paris, **2-3pm** Toronto, **11am-noon** Americas/Los Angeles  
-   
-Note: These are the minutes taken in real-time. The official minutes can be found on [the WebGPU wiki](https://github.com/gpuweb/gpuweb/wiki).  
-If you didn't receive a [meet.google.com](http://meet.google.com) invitation and plan on participating, please send **dneto** a Google Apps enabled address and he'll add you.
 
 # Attendance
 
