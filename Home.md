@@ -24,6 +24,7 @@ Also see Google Drive directories with raw minutes for:
 
 ### 2026
 
+- [[GPU Web 2026‐02‐24/25 WGSL]]
 - [[GPU Web 2026‐02‐10 WGSL]]
 - [[GPU Web 2026‐02‐04]]
 - [[GPU Web 2026‐02‐03 WGSL]]
