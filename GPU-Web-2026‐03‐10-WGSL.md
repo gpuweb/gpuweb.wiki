@@ -1,5 +1,5 @@
 **Chair:** JB  
-**Scribes:** DS, DN
+**Scribes:** DS, DN  
 **Time:** Tuesday **7-8pm** Paris, **2-3pm** Toronto, **11am-noon** Americas/Los Angeles  
 
 # Attendance
