@@ -25,14 +25,12 @@
 
 | Mac, Windows (x86/x64), ChromeOS | Android | Linux | Windows (ARM64) |
 |:---|:---|:---|:---|
-| ✅ [113][cr113] | ✅ ARM/Qualcomm/Intel, Android 12+: [121][cr121]<br><br>✅ Imagination, Android 16+: [139][cr-imgtec]<br><br>👷 Others: TBD | 🔜 Intel Gen12+: [144 Beta (Stable 2025-01-13)][cr144]<br><br><details><summary>👷 Others: Behind a flag</summary> Requires launching the browser from the command line with:<br><code>--enable-unsafe-webgpu --ozone-platform=x11 --use-angle=vulkan --enable-features=Vulkan,VulkanFromANGLE</code><br>(Make sure your graphics drivers are up-to-date! If it still doesn't work, comment on <a href="https://github.com/gpuweb/gpuweb/issues/5022">#5022</a>.)</details> | <details><summary>👷 Behind a flag</summary> Requires <code>chrome://flags/#enable-unsafe-webgpu</code> or the <code>--enable-unsafe-webgpu</code> command line flag.</details> |
+| ✅ [113][cr113] | ✅ ARM/Qualcomm/Intel, Android 12+: [121][cr121]<br><br>✅ Imagination, Android 16+: [139][cr-imgtec]<br><br>👷 Others: TBD | ✅ Intel Gen12+: [144][cr144]<br><br><details><summary>👷 Others: Behind a flag</summary> Requires launching the browser from the command line with:<br><code>--enable-unsafe-webgpu --ozone-platform=x11 --use-angle=vulkan --enable-features=Vulkan,VulkanFromANGLE</code><br>(Make sure your graphics drivers are up-to-date! If it still doesn't work, comment on <a href="https://github.com/gpuweb/gpuweb/issues/5022">#5022</a>.)</details> | <details><summary>👷 Behind a flag</summary> Requires <code>chrome://flags/#enable-unsafe-webgpu</code> or the <code>--enable-unsafe-webgpu</code> command line flag.</details> |
 
 [cr113]: https://developer.chrome.com/blog/new-in-webgpu-113
 [cr121]: https://developer.chrome.com/blog/new-in-webgpu-121
 [cr-imgtec]: https://chromiumdash.appspot.com/commit/472e65391d0736097e9aa13f0cce7849876abe2a
-[cr144]: https://crbug.com/442791440
-
-<!-- TODO: update cr144 to point to blog when available -->
+[cr144]: https://developer.chrome.com/blog/new-in-webgpu-144
 
 Implementation based on the [Dawn](https://github.com/google/dawn) C++ project.
 
