@@ -64,33 +64,3 @@ In macOS Tahoe 26, iOS 26, iPadOS 26, and visionOS 26, WebGPU is supported and e
 Work [in progress](https://github.com/servo/servo/projects/24), enabled by "dom.webgpu.enabled" pref.
 
 Implementation based on the [wgpu](https://github.com/gfx-rs/wgpu) Rust project.
-
----
-
-# Materials
-
-<!-- TODO: https://github.com/webgpu/webgpu.org/issues/2 - move all of these links to webgpu.org and remove them from here -->
-
-## Samples
-
-* [webgpu-samples](https://austineng.github.io/webgpu-samples/) for Chrome and Firefox (uses WGSL, or GLSL via SPIR-V)
-* [wgpu-rs samples](https://wgpu.rs) for Firefox and Chrome (uses GLSL via SPIR-V), compiled from [Rust](https://github.com/gfx-rs/wgpu-rs)
-* [WebKit/Safari Demos](https://webkit.org/demos/webgpu) See above samples
-
-## Demos
-
-* [webgpu-clustered-shading](https://github.com/toji/webgpu-clustered-shading)
-* [Meta-balls](https://toji.github.io/webgpu-metaballs/)
-* [Spookyball](https://spookyball.com/) - 3D version of "Breakout", Halloween theme.
-* [three.js WebGPURenderer](https://threejs.org/examples/?q=webgpu)
-
-## Articles
-
-* [Get started with GPU Compute on the Web](https://developers.google.com/web/updates/2019/08/get-started-with-gpu-compute-on-the-web)
-* [WebGPUFundamentals](https://webgpufundamentals.org)
-
-## Frameworks
-
-* [Babylon.js](https://www.babylonjs.com/)
-  * [WebGPU documentation](https://doc.babylonjs.com/extensions/webgpu)
-  * Performance comparison demo of [WebGL Forest](https://www.babylonjs.com/Demos/WebGPU/forestWebGL.html) vs [WebGPU Forest](https://www.babylonjs.com/Demos/WebGPU/forestWebGPU.html)
