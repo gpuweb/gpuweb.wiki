@@ -36,16 +36,17 @@ Implementation based on the [Dawn](https://github.com/google/dawn) C++ project.
 
 ## Firefox
 
-| Windows | Mac (macOS 26+, Apple Silicon) | Mac (other) | Linux | Android |
+| Windows | Mac (Apple Silicon) | Mac (other) | Linux | Android |
 |:---|:---|:---|:---|:---|
-| ✅ [141][fx141] ([blog post][fx141blog]) | ✅ [145][fx145] | 👷 Nightly <sup>1</sup> | 👷 Nightly <sup>1</sup> | 👷 Behind a flag <sup>2</sup> |
+| ✅ [141][fx141] ([blog post][fx141blog]) | ✅ [145][fx145] on macOS 26+<br>✅ [147][fx147] on all macOS versions | 👷 Nightly <sup>1</sup> | 👷 Nightly <sup>1</sup> | 👷 Behind a flag <sup>2</sup> |
 
-- <sup>1</sup> Enabled by default in Nightly, but not Stable/Beta. Mozilla expects to ship on Linux, in 2026. Additional Mac platforms are TBD.
+- <sup>1</sup> Enabled by default in Nightly, but not Stable/Beta. Mozilla expects to ship on Linux in 2026. Additional Mac platforms are TBD.
 - <sup>2</sup> Disabled by default. Use Firefox Beta or Nightly and set the `about:config` setting `gfx.webgpu.ignore-blocklist` to enable. Mozilla expects to do work on Android in 2026.
 
 [fx141]: https://www.firefox.com/en-US/firefox/141.0/releasenotes/
 [fx141blog]: https://mozillagfx.wordpress.com/2025/07/15/shipping-webgpu-on-windows-in-firefox-141/
 [fx145]: https://www.firefox.com/en-US/firefox/145.0/releasenotes/
+[fx147]: https://www.firefox.com/en-US/firefox/147.0/releasenotes/
 
 Implementation based on the [wgpu](https://github.com/gfx-rs/wgpu) Rust project.
 
