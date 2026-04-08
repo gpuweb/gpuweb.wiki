@@ -31,7 +31,9 @@
 [cr121]: https://developer.chrome.com/blog/new-in-webgpu-121
 [cr-imgtec]: https://chromiumdash.appspot.com/commit/472e65391d0736097e9aa13f0cce7849876abe2a
 [cr144]: https://developer.chrome.com/blog/new-in-webgpu-144
-[cr147]: https://developer.chrome.com/docs/web-platform/webgpu/news <!-- TODO: direct link once published -->
+[cr147]: https://developer.chrome.com/docs/web-platform/webgpu/news
+
+<!-- TODO: cr147 direct link once published -->
 
 Implementation based on the [Dawn](https://github.com/google/dawn) C++ project.
 
