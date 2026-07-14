@@ -71,17 +71,17 @@ WIP, the list of all the people invited to the meeting. **In bold, the people th
 
 * JB: Added indexing of swizzles for assignment.  
 * JB: DN noted that the platform shading languages support this. Is that intended as evidence for the value of assigning to indexed swizzles, or does Dawn actually implement WGSL swizzle assignment in terms of the platform shading languages’ swizzle assignment? I would have thought that WGSL’s behavioral requirements were too strict (and appropriately so\!) to be able to trust the platform.  
-* JB: List minute excitement. Dynamic accessing of swizzles to produce references. First question, though I saw question about the uniformity requirements of these indices, did I imagine that?  
+* JB: List minute excitement. Dynamic accessing of swizzles to produce references. First question, I thought I saw a question about the uniformity requirements of these indices, did I imagine that?  
 * DN: Don't recall anything like that  
-* JB: Discussion in issue is about, the underlying platform languages support it and I was wondering if that was intended as evidence this is valuable and expected, or if dawn would implement wgsl sizzle in terms of platform swizzle  
-* DN: Second is false, don't trust the underlying to do that. This case from a review from AB where he didn’t realize this was excluded. I'd left it out of the original proposal and we could tweak it later. His argument was we don't want to have to add a language feature about this in the future for this small confusing thing. Seemed easy to add for completeness sake. Once I whiteboard it, it seemed simple and the spec change was small.Not implemented in Tint yet, but will do so if this is accepted.  
+* JB: Discussion in issue is about, the underlying platform languages support it and I was wondering if that was intended as evidence this is valuable and expected, or if dawn would implement wgsl swizzle in terms of platform swizzle.  
+* DN: The second is false, we don't trust the underlying platform to get the behavior right. This came from a review from AB where he didn’t realize this was excluded. I'd left it out of the original proposal and we could tweak it later. His argument was we don't want to have to add a language feature about this in the future for this small confusing thing. Seemed easy to add for completeness sake. Once I whiteboard it, it seemed simple and the spec change was small. Not implemented in Tint yet, but will do so if this is accepted.  
 * JB: Just have a lookup table to map i to something reasonable  
 * DN: Can be dynamic  
-* JB: Can't be dynamic swizzle  
-* DN: Not dynamic swizzle but you can have indirection of i into the swizzle index function.  
+* JB: A swizzle view’s index list is still always statically determined, right?  
+* DN: Yes, no dynamic swizzle but you can have indirection of i into the swizzle index function.  
 * JB: Take index, clamp and lookup in table and use that as the index. Wonder if that's what users expect they're getting  
 * DN: No idea what they expect, but it does help composibility.  
-* JB: Nice substitutability thing. Category of things you can index is what you can assign too which is nice. Reassured you aren't using platform swizzle.  
+* JB: Nice substitutability thing. Category of things you can index is the same what you can assign to which is nice. Reassured you aren't using platform swizzle.  
 * JB: Thanks for clarification, will do a proper review  
 * DN: Been making each change small and incremental so should be able to pickup where you left off before.  
 * JB and Apple to re-review
