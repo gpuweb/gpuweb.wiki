@@ -69,5 +69,6 @@ WIP, the list of all the people invited to the meeting. **In bold, the people th
 ### Support "uniform texel buffer" and "storage texel buffer"? [\#162](https://github.com/gpuweb/gpuweb/issues/162)
 * JB: I think GitHub automation incorrectly moved this to “In Progress”, but I don’t remember us prioritizing texel buffers, and the texel buffer proposal didn’t make the top three list, so I moved this to late M2.
 * Yes, late M2 is okay for this
+* JB: [added after meeting] In triage discussion, we decided that since we were unlikely to work on this, let alone land it, before November, it didn’t belong in M2.
 ### Let developers statically assert uniformity of control flow and expressions. [\#6955](https://github.com/gpuweb/gpuweb/issues/6955)
 * JB: New issue. Added at bottom of M2 stack. Raise?
