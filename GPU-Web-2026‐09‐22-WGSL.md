@@ -107,6 +107,6 @@ WIP, the list of all the people invited to the meeting. **In bold, the people th
 
 ## Subgroup Matrix
 
-* AB**:** Putting up a proposal change. D3D not all wave sizes work. We'll add some extra elements to the configurations so we can support D3D. Possible in future extensions they'd be usable as well. Will just set to the subgroup min/max size.  
+* AB: Putting up a proposal change. D3D not all wave sizes work. We'll add some extra elements to the configurations so we can support D3D. Possible in future extensions they'd be usable as well. Will just set to the subgroup min/max size.  
 * JB: When have new text, will be a PR?  
 * AB: Yes.
