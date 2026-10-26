@@ -105,7 +105,7 @@ WIP, the list of all the people invited to the meeting. **In bold, the people th
 * JB: Lets merge this with an issues section. Relevant proposal, bar is low.   
 * JB: **RESOLVED: accept as a proposal.**
 
-## Subgroup Matrix
+## Subgroup Matrix [#10964](https://github.com/gpuweb/gpuweb/pull/10964)
 
 * AB: Putting up a proposal change. D3D not all wave sizes work. We'll add some extra elements to the configurations so we can support D3D. Possible in future extensions they'd be usable as well. Will just set to the subgroup min/max size.  
 * JB: When have new text, will be a PR?  
