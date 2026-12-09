@@ -161,11 +161,11 @@
 
 ## [\[Subgroup-Matrix\] Investigation : Workgroup Matrices and Flexible Dimensions · \#11078](https://github.com/gpuweb/gpuweb/issues/11078)
 
-The committee didn't have time to discuss this agenda item.
+The committee didn't have time to discuss this agenda item in this meeting.
 
 ## [Compose Subgroup Matrix Operations \#11079 \- gpuweb](https://github.com/gpuweb/gpuweb/issues/11079)
 
-The committee didn't have time to discuss this agenda item.
+The committee didn't have time to discuss this agenda item in this meeting.
 
 # Proposals to review
 
