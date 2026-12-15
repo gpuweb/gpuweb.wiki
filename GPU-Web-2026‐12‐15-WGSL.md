@@ -1,5 +1,5 @@
 **Chair:** JB  
-<br>**Scribes:** DN  
+**Scribes:** DN  
 
 # Attendance
 
